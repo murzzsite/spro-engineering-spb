@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /blog/preview/
 
 Sitemap: https://tdom78.ru/sitemap.xml

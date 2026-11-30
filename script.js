@@ -12,6 +12,7 @@ const BOT_LINK = 'https://t.me/psv_mont_bot';
   $$('[data-bot]').forEach(a => { a.href = BOT_LINK; });
   const yearEl = $('#year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
+  if (!$('#scheme')) return; // страницы блога: остальная логика только для главной
 
   // ===== SCENE: схема дома по слоям =====
   const scene = $('#scheme');

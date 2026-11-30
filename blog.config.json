@@ -1,0 +1,39 @@
+{
+  "siteName": "Теплый дом",
+  "siteUrl": "https://tdom78.ru",
+  "lang": "ru",
+  "repo": "murzzsite/spro-engineering-spb",
+  "ref": "RMQARYPYMG",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи об отоплении, электрике и выборе подрядчика для частного дома в Санкт-Петербурге и Ленинградской области.",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Теплый дом",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Остались вопросы по вашему объекту?",
+  "ctaText": "Оставьте заявку: подготовим ориентир по смете, проект отопления и водоснабжения бесплатно, смета фиксируется до монтажа.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#contact",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html"
+  ],
+  "indexNowKey": "58ff95dfe8aa0eba7d8e78572c730fe3",
+  "previewSecret": "736805c97d473765",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "bg": "var(--bg)",
+    "surface": "var(--surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}
