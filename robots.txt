@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://murzzsite.github.io/spro-engineering-spb/sitemap.xml
+Sitemap: https://tdom78.ru/sitemap.xml

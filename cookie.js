@@ -9,7 +9,7 @@
     b.className = 'ck-bar';
     b.setAttribute('role', 'region');
     b.setAttribute('aria-label', 'Уведомление о cookie');
-    b.innerHTML = '<p>Сайт сохраняет в браузере технические данные (cookie и localStorage), чтобы работать корректно. Подробнее в <a href="privacy.html">политике конфиденциальности</a>.</p><button type="button">Понятно</button>';
+    b.innerHTML = '<p>Сайт сохраняет в браузере технические данные (cookie и localStorage), чтобы работать корректно. Подробнее в <a href="/privacy.html">политике конфиденциальности</a>.</p><button type="button">Понятно</button>';
     b.querySelector('button').addEventListener('click', function () {
       try { localStorage.setItem(KEY, '1'); } catch (e) {}
       b.remove();
