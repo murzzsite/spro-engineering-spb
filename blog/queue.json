@@ -1,17 +1,14 @@
 {
   "site": "https://tdom78.ru",
   "updated": "2026-12-02",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "skolko-stoit-otoplenie-chastnogo-doma-pod-klyuch-spb-lo",
-      "path": "articles/skolko-stoit-otoplenie-chastnogo-doma-pod-klyuch-spb-lo.md",
       "title": "Сколько стоит отопление частного дома под ключ в Петербурге и Ленинградской области",
-      "description": "Сколько стоит отопление частного дома под ключ в Петербурге и Ленинградской области: ориентир за квадратный метр, из чего складывается смета и как не получить рост цены.",
-      "reading_time": "7 мин чтения",
-      "preview_url": "https://tdom78.ru/blog/preview/353a72135870/skolko-stoit-otoplenie-chastnogo-doma-pod-klyuch-spb-lo/"
+      "date": "2026-12-09"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "kak-vybrat-podryadchika-po-otopleniyu-i-elektrike",
