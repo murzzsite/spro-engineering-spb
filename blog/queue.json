@@ -1,13 +1,8 @@
 {
   "site": "https://tdom78.ru",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "elektromontazh-v-chastnom-dome",
-      "title": "Электромонтаж в частном доме: что решить до начала работ",
-      "date": "2026-12-12"
-    },
     {
       "slug": "teplyy-pol-ili-radiatory",
       "title": "Тёплый пол или радиаторы: что выбрать для частного дома",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "elektromontazh-v-chastnom-dome",
+      "title": "Электромонтаж в частном доме: что решить до начала работ",
+      "url": "https://tdom78.ru/blog/elektromontazh-v-chastnom-dome/",
+      "date": "2026-12-12"
+    },
     {
       "slug": "skolko-stoit-otoplenie-chastnogo-doma-pod-klyuch-spb-lo",
       "title": "Сколько стоит отопление частного дома под ключ в Петербурге и Ленинградской области",
