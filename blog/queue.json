@@ -3,14 +3,6 @@
   "updated": "2026-12-14",
   "awaiting": [
     {
-      "slug": "kotelnaya-v-chastnom-dome",
-      "path": "articles/kotelnaya-v-chastnom-dome.md",
-      "title": "Котельная в частном доме: что решить до монтажа",
-      "description": "Что размещают в котельной частного дома, какие решения принять в проекте до монтажа и что проверить в смете. Санкт-Петербург и Ленинградская область.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://tdom78.ru/blog/preview/125849385a58/kotelnaya-v-chastnom-dome/"
-    },
-    {
       "slug": "ustanovka-gazgoldera-etapy",
       "path": "articles/ustanovka-gazgoldera-etapy.md",
       "title": "Установка газгольдера для частного дома по этапам",
@@ -20,6 +12,11 @@
     }
   ],
   "scheduled": [
+    {
+      "slug": "kotelnaya-v-chastnom-dome",
+      "title": "Котельная в частном доме: что решить до монтажа",
+      "date": "2026-12-18"
+    },
     {
       "slug": "teplyy-pol-ili-radiatory",
       "title": "Тёплый пол или радиаторы: что выбрать для частного дома",
