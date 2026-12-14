@@ -1,16 +1,7 @@
 {
   "site": "https://tdom78.ru",
   "updated": "2026-12-14",
-  "awaiting": [
-    {
-      "slug": "ustanovka-gazgoldera-etapy",
-      "path": "articles/ustanovka-gazgoldera-etapy.md",
-      "title": "Установка газгольдера для частного дома по этапам",
-      "description": "Как проходит установка газгольдера для частного дома: от проекта и котлована до засыпки и подключения отопления. На что смотреть заказчику.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://tdom78.ru/blog/preview/30423d730552/ustanovka-gazgoldera-etapy/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [
     {
       "slug": "kotelnaya-v-chastnom-dome",
@@ -21,6 +12,11 @@
       "slug": "teplyy-pol-ili-radiatory",
       "title": "Тёплый пол или радиаторы: что выбрать для частного дома",
       "date": "2026-12-15"
+    },
+    {
+      "slug": "ustanovka-gazgoldera-etapy",
+      "title": "Установка газгольдера для частного дома по этапам",
+      "date": "2026-12-21"
     }
   ],
   "published": [
