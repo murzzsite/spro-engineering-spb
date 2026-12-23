@@ -129,8 +129,8 @@ function loadChrome() {
   const grab = re => { const m = indexHtml.match(re); return m ? rewrite(m[0]) : ''; };
   headerHtml = grab(/<header[\s\S]*?<\/header>/i);
   footerHtml = grab(/<footer[\s\S]*?<\/footer>/i);
-  metrika = (indexHtml.match(/<!--\s*Yandex\.Metrika counter\s*-->[\s\S]*?<!--\s*\/Yandex\.Metrika counter\s*-->/i) || [''])[0];
-  hitScript = (indexHtml.match(/<script>\(function\(\)\{try\{var u="https:\/\/lead-relay[^"]*\/hit"[\s\S]*?<\/script>/) || [''])[0];
+  metrika = grab(/<!--\s*Analytics consent\s*-->[\s\S]*?<!--\s*\/Analytics consent\s*-->/i);
+  hitScript = '';
   headLinks = (indexHtml.match(/<head>([\s\S]*?)<\/head>/i)?.[1].match(/<link[^>]+>/gi) || [])
     .filter(t => /rel="(icon|preconnect|stylesheet|apple-touch-icon)"/.test(t)).map(rewrite).join('\n');
   themeColor = (indexHtml.match(/<meta name="theme-color"[^>]*>/i) || [''])[0];
@@ -168,7 +168,7 @@ ${body}
 </main>
 ${footerHtml}
 ${hasScript ? `<script src="${BASE}/script.js" defer></script>` : ''}
-${fs.existsSync(path.join(ROOT, 'cookie.js')) ? `<script src="${BASE}/cookie.js" defer></script>` : ''}
+
 ${metrika}
 ${hitScript}
 </body>
