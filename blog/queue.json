@@ -1,7 +1,32 @@
 {
   "site": "https://tdom78.ru",
-  "updated": "2026-12-22",
-  "awaiting": [],
+  "updated": "2026-12-23",
+  "awaiting": [
+    {
+      "slug": "inzheneria-do-otdelki",
+      "path": "articles/inzheneria-do-otdelki.md",
+      "title": "Отопление, вода и электрика: почему их лучше обсудить до отделки",
+      "description": "Если подрядчики знакомятся друг с другом уже после начала отделки, в доме возникают лишние пути обхода и переделки. Отопление, вода и электрика: почему их лучше обсудить до отделки.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://tdom78.ru/blog/preview/19bcacb9c63b/inzheneria-do-otdelki/"
+    },
+    {
+      "slug": "smeta-inzheneria",
+      "path": "articles/smeta-inzheneria.md",
+      "title": "Как читать смету инженерных работ на частный дом",
+      "description": "Две итоговые суммы могут отличаться потому, что подрядчики посчитали разный объём. Как читать смету инженерных работ на частный дом.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://tdom78.ru/blog/preview/b9f04f293114/smeta-inzheneria/"
+    },
+    {
+      "slug": "vodasnab",
+      "path": "articles/vodasnab.md",
+      "title": "Водоснабжение частного дома: что обсудить до заказа монтажа",
+      "description": "Первый вопрос при планировании водоснабжения — источник. Водоснабжение частного дома: что обсудить до заказа монтажа.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://tdom78.ru/blog/preview/b8a4849df516/vodasnab/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {

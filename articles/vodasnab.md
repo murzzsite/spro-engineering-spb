@@ -4,6 +4,7 @@ description: "Первый вопрос при планировании водо
 slug: "vodasnab"
 category: "Инженерные системы"
 status: draft
+notified: true
 ---
 
 ## Откуда поступает вода и как ею пользуются?

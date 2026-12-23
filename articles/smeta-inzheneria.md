@@ -4,6 +4,7 @@ description: "Две итоговые суммы могут отличаться
 slug: "smeta-inzheneria"
 category: "Инженерные системы"
 status: draft
+notified: true
 ---
 
 ## Смотрите на состав работ

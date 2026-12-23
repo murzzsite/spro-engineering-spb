@@ -4,6 +4,7 @@ description: "Если подрядчики знакомятся друг с д�
 slug: "inzheneria-do-otdelki"
 category: "Инженерные системы"
 status: draft
+notified: true
 ---
 
 ## Начните с одного плана
