@@ -5,6 +5,7 @@ slug: "smeta-inzheneria"
 category: "Инженерные системы"
 status: approved
 notified: true
+date: 2026-12-28
 ---
 
 ## Смотрите на состав работ

@@ -3,14 +3,6 @@
   "updated": "2026-12-25",
   "awaiting": [
     {
-      "slug": "smeta-inzheneria",
-      "path": "articles/smeta-inzheneria.md",
-      "title": "Как читать смету инженерных работ на частный дом",
-      "description": "Две итоговые суммы могут отличаться потому, что подрядчики посчитали разный объём. Как читать смету инженерных работ на частный дом.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://tdom78.ru/blog/preview/b9f04f293114/smeta-inzheneria/"
-    },
-    {
       "slug": "vodasnab",
       "path": "articles/vodasnab.md",
       "title": "Водоснабжение частного дома: что обсудить до заказа монтажа",
@@ -19,7 +11,13 @@
       "preview_url": "https://tdom78.ru/blog/preview/b8a4849df516/vodasnab/"
     }
   ],
-  "scheduled": [],
+  "scheduled": [
+    {
+      "slug": "smeta-inzheneria",
+      "title": "Как читать смету инженерных работ на частный дом",
+      "date": "2026-12-28"
+    }
+  ],
   "published": [
     {
       "slug": "inzheneria-do-otdelki",
