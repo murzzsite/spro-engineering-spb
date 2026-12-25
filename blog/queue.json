@@ -1,15 +1,7 @@
 {
   "site": "https://tdom78.ru",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "awaiting": [
-    {
-      "slug": "inzheneria-do-otdelki",
-      "path": "articles/inzheneria-do-otdelki.md",
-      "title": "Отопление, вода и электрика: почему их лучше обсудить до отделки",
-      "description": "Если подрядчики знакомятся друг с другом уже после начала отделки, в доме возникают лишние пути обхода и переделки. Отопление, вода и электрика: почему их лучше обсудить до отделки.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://tdom78.ru/blog/preview/19bcacb9c63b/inzheneria-do-otdelki/"
-    },
     {
       "slug": "smeta-inzheneria",
       "path": "articles/smeta-inzheneria.md",
@@ -29,6 +21,12 @@
   ],
   "scheduled": [],
   "published": [
+    {
+      "slug": "inzheneria-do-otdelki",
+      "title": "Отопление, вода и электрика: почему их лучше обсудить до отделки",
+      "url": "https://tdom78.ru/blog/inzheneria-do-otdelki/",
+      "date": "2026-12-25"
+    },
     {
       "slug": "ustanovka-gazgoldera-etapy",
       "title": "Установка газгольдера для частного дома по этапам",
