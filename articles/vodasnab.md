@@ -5,6 +5,7 @@ slug: "vodasnab"
 category: "Инженерные системы"
 status: approved
 notified: true
+date: 2026-12-31
 ---
 
 ## Откуда поступает вода и как ею пользуются?

@@ -1,21 +1,17 @@
 {
   "site": "https://tdom78.ru",
   "updated": "2026-12-25",
-  "awaiting": [
-    {
-      "slug": "vodasnab",
-      "path": "articles/vodasnab.md",
-      "title": "Водоснабжение частного дома: что обсудить до заказа монтажа",
-      "description": "Первый вопрос при планировании водоснабжения — источник. Водоснабжение частного дома: что обсудить до заказа монтажа.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://tdom78.ru/blog/preview/b8a4849df516/vodasnab/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [
     {
       "slug": "smeta-inzheneria",
       "title": "Как читать смету инженерных работ на частный дом",
       "date": "2026-12-28"
+    },
+    {
+      "slug": "vodasnab",
+      "title": "Водоснабжение частного дома: что обсудить до заказа монтажа",
+      "date": "2026-12-31"
     }
   ],
   "published": [
