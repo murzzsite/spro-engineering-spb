@@ -10,6 +10,7 @@ const SITE = CFG.siteUrl.replace(/\/+$/, '');
 const BASE = new URL(SITE).pathname.replace(/\/+$/, ''); // '' для своего домена, '/repo' для github.io
 const CADENCE = CFG.cadenceDays ?? 7;
 const HOME_LATEST = CFG.homeLatest ?? 3;
+const DEFAULT_OG_IMAGE = CFG.defaultOgImage ? new URL(CFG.defaultOgImage, `${SITE}/`).href : '';
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const nowMsk = new Date(Date.now() + 3 * 3600e3);
@@ -140,6 +141,7 @@ loadChrome();
 const theme = CFG.theme || {};
 
 function page({ title, description, canonical, robots, ogImage, ogType = 'website', body, jsonld = [], bodyClass = '' }) {
+  const shareImage = ogImage || DEFAULT_OG_IMAGE;
   return `<!DOCTYPE html>
 <html lang="${CFG.lang || 'ru'}">
 <head>
@@ -154,7 +156,7 @@ function page({ title, description, canonical, robots, ogImage, ogType = 'websit
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="ru_RU">
-${ogImage ? `<meta property="og:image" content="${ogImage}">` : ''}
+${shareImage ? `<meta property="og:image" content="${esc(shareImage)}">` : ''}
 <link rel="alternate" type="application/rss+xml" title="${esc(CFG.siteName)} | блог" href="${SITE}/feed.xml">
 ${themeColor}
 ${headLinks}

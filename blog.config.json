@@ -1,6 +1,7 @@
 {
   "siteName": "Теплый дом",
   "siteUrl": "https://tdom78.ru",
+  "defaultOgImage": "img/kotelnaya-kotly-kollektor.jpg",
   "lang": "ru",
   "repo": "murzzsite/spro-engineering-spb",
   "ref": "RMQARYPYMG",
