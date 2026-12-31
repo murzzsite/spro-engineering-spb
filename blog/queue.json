@@ -1,15 +1,15 @@
 {
   "site": "https://tdom78.ru",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "vodasnab",
       "title": "Водоснабжение частного дома: что обсудить до заказа монтажа",
+      "url": "https://tdom78.ru/blog/vodasnab/",
       "date": "2026-12-31"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "smeta-inzheneria",
       "title": "Как читать смету инженерных работ на частный дом",
