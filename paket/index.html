@@ -27,12 +27,34 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:600}.cover{display:none}
 footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;color:var(--mut);font-size:14px}
 @media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}.grid.one{grid-template-columns:1fr}.grid.small{grid-template-columns:repeat(3,1fr)}.post{grid-template-columns:1fr}}
 @media print{nav,.msg button,video,.vids,.noprint,.btn{display:none}body{max-width:none;padding:0;font-size:12.5px}.cover{display:block;break-after:page}.cover img{width:100%;height:268mm;object-fit:cover;display:block}h2{break-before:page;margin-top:0}h3{break-after:avoid}.msg,.post,img,tr,.card{break-inside:avoid}.post{grid-template-columns:36% 1fr}.grid{grid-template-columns:repeat(3,1fr)}.grid.one{grid-template-columns:1fr}.sheet{max-width:360px}}
-</style></head><body><div class="cover"><img src="pdfcover.jpg" alt=""></div><img class="logo" src="logo.png" alt="Теплый дом">
+</style><style>#journal{margin:28px 0;padding:18px 0 0;border-top:3px solid var(--journal-tone);font:inherit;color:#192631;overflow-wrap:anywhere;scroll-margin-top:74px}
+#journal *{box-sizing:border-box}
+#journal h2{color:#192631;font-size:clamp(22px,4vw,27px);line-height:1.2;padding:0;border:0;margin:0 0 10px}
+#journal .jc-row{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap;justify-content:space-between}
+#journal .jc-row>a{font-weight:600;font-size:15px;line-height:1.4;display:inline}
+#journal .jc-tip{font-size:16px;line-height:1.5;color:#354657;margin:8px 0 16px}
+#journal a{color:var(--journal-tone);text-decoration:underline;text-underline-offset:3px;white-space:normal;line-height:1.42;background:none;display:inline;padding:0;overflow-wrap:anywhere}
+#journal details{margin:8px 0;padding:0;background:#fff;border:1px solid #d5dfe6;border-radius:10px}
+#journal summary{display:list-item;padding:14px;cursor:pointer;font-size:17px;font-weight:650;line-height:1.4;color:#172734}
+#journal summary::marker{color:var(--journal-tone)}
+#journal ol{list-style:none;padding:0 14px;margin:0}
+#journal li{padding:14px 0;margin:0;display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:8px 12px;border:0;border-top:1px solid #e0e6ea;line-height:1.46;align-items:center;color:#283848;font-size:16px;background:none;border-radius:0;box-shadow:none}
+#journal li:before{display:none}
+#journal time{font-weight:500;display:block;font-size:14px;color:#526373;margin:0 0 6px}
+#journal .jc-name{min-width:0;flex:1}
+#journal .jc-button{font:inherit;font-weight:600;font-size:14px;line-height:1.2;position:static;display:inline-block;background:var(--journal-tone);border:0;border-radius:8px;padding:10px 13px;margin:0;color:white;min-height:44px;max-width:100%;width:auto;cursor:pointer;white-space:normal}
+#journal .jc-button:focus-visible,#journal summary:focus-visible,#journal a:focus-visible{outline:2px solid #175995;outline-offset:3px}
+#journal input{width:100%;min-height:44px;grid-column:1/-1;font:inherit;border:1px solid #728494;padding:6px}
+#journal .jc-caption{padding:0 14px 10px;font-size:15px;color:#495967;margin:0}
+#journal .jc-status{font-size:14px;line-height:1.5;color:#4a5861;margin:8px 2px}
+#journal .jc-status:empty{display:none}
+@media(max-width:575px){#journal li{grid-template-columns:minmax(0,1fr)}#journal .jc-button{justify-self:start}}
+@media print{#journal .jc-button{display:none}}</style></head><body><div class="cover"><img src="pdfcover.jpg" alt=""></div><img class="logo" src="logo.png" alt="Теплый дом">
 <h1 data-cap="Это ваша страница: здесь всё по пакету. Покажу за минуту.">Степан, ваши материалы</h1><div style="display:block;box-sizing:border-box;position:relative;max-width:100%;margin:18px auto;padding:16px 18px;font:16px/1.5 system-ui,sans-serif;text-align:left;background:#f3f6f5;color:#142d32;border-inline-start:4px solid #aa432d"><a href="start31/" style="display:inline;color:#124c57;background:none;text-decoration:underline;text-underline-offset:3px;font-weight:700;white-space:normal">План публикаций на четыре недели ↗</a><div style="font-size:15px;margin-top:4px;color:#34484d">12 карточек и подписей, объявления для Директа и ВК, расчёт бюджета</div></div><p style="font:600 16px/1.6 system-ui,sans-serif;overflow-wrap:anywhere;margin:14px 0"><a href="max-2027.html">Подборка каналов MAX и тексты</a> · <a href="max-2027.pdf">Скачать PDF</a> · <a href="../podgotovka.html">Памятка для клиентов</a></p>
 <p><a href="zayavki.html">Ссылки, тексты и QR для сбора заявок</a></p><p>Здесь всё по пакету «Максимум»: то, что у вас уже есть на сайте, и тексты, картинки и ролики из ваших фото и цен. Делать всё сразу не нужно, начните с трёх пунктов ниже.</p><p class="noprint"><a class="btn" href="razbor.mp4" target="_blank">Видео на минуту: где что лежит</a><a class="btn" href="papka.pdf" target="_blank">Всё одним PDF</a></p>
-<nav><a href="#karty">Карты и сайт</a><a href="#razbor">Распаковка</a><a href="#soc">Соцсети</a><a href="#prod">Продажи</a><a href="#rek">Реклама</a><a href="#video">Ролики</a><a href="#dalshe">Что дальше</a></nav>
+<nav><a href="#journal">Статьи</a><a href="#karty">Карты и сайт</a><a href="#razbor">Распаковка</a><a href="#soc">Соцсети</a><a href="#prod">Продажи</a><a href="#rek">Реклама</a><a href="#video">Ролики</a><a href="#dalshe">Что дальше</a></nav>
 <div class="first" data-cap="Сначала сделайте вот это, остальное потом."><h3>С чего начать</h3><ol><li>Распечатайте плакат с QR-кодом и отдайте его заказчику, которому недавно сдали объект. Код ведёт на отзывы вашей карточки в Яндексе.</li><li>Выложите первый пост: картинка и текст уже готовы. Начните с Instagram, раз вы его только заводите.</li><li>Напишите трём партнёрам из списка в разделе «Реклама». Текст сообщения там же.</li></ol></div>
-<p style="padding:14px;border:1px solid #888;border-radius:8px"><a href="novye-stati.html"><b>Новые статьи на согласование (3)</b></a></p><h2 id="karty" data-cap="Здесь карты и отзывы: тексты карточек, плакат с QR и ответы на отзывы.">Карты, отзывы и сайт</h2>
+<p style="padding:14px;border:1px solid #888;border-radius:8px"><a href="novye-stati.html"><b>Статьи блога и очередь публикаций</b></a></p><section id="journal" style="--journal-tone:#a42f1b" aria-label="Статьи блога"><div class="jc-row"><h2>Статьи</h2><a href="../blog/" target="_blank" rel="noopener">Открыть блог ↗</a></div><p class="jc-tip">До начала отделки можно отправить памятку о том, как согласовать отопление, воду и электрику. На вопрос о составе цены удобно ответить ссылкой на разбор сметы.</p><div data-papers><details open><summary>Ссылки на публикации</summary><ol><li><div class="jc-name"><a href="https://tdom78.ru/blog/vodasnab/" target="_blank" rel="noopener">Водоснабжение частного дома: что обсудить до заказа монтажа</a></div></li><li><div class="jc-name"><a href="https://tdom78.ru/blog/smeta-inzheneria/" target="_blank" rel="noopener">Как читать смету инженерных работ на частный дом</a></div></li><li><div class="jc-name"><a href="https://tdom78.ru/blog/inzheneria-do-otdelki/" target="_blank" rel="noopener">Отопление, вода и электрика: почему их лучше обсудить до отделки</a></div></li><li><div class="jc-name"><a href="https://tdom78.ru/blog/ustanovka-gazgoldera-etapy/" target="_blank" rel="noopener">Установка газгольдера для частного дома по этапам</a></div></li><li><div class="jc-name"><a href="https://tdom78.ru/blog/kotelnaya-v-chastnom-dome/" target="_blank" rel="noopener">Котельная в частном доме: что решить до монтажа</a></div></li><li><div class="jc-name"><a href="https://tdom78.ru/blog/teplyy-pol-ili-radiatory/" target="_blank" rel="noopener">Тёплый пол или радиаторы: что выбрать для частного дома</a></div></li><li><div class="jc-name"><a href="https://tdom78.ru/blog/elektromontazh-v-chastnom-dome/" target="_blank" rel="noopener">Электромонтаж в частном доме: что решить до начала работ</a></div></li><li><div class="jc-name"><a href="https://tdom78.ru/blog/skolko-stoit-otoplenie-chastnogo-doma-pod-klyuch-spb-lo/" target="_blank" rel="noopener">Сколько стоит отопление частного дома под ключ в Петербурге и Ленинградской области</a></div></li><li><div class="jc-name"><a href="https://tdom78.ru/blog/kak-vybrat-podryadchika-po-otopleniyu-i-elektrike/" target="_blank" rel="noopener">Как выбрать подрядчика по отоплению и электрике для частного дома</a></div></li></ol></details></div><div class="jc-status" role="status"></div></section><h2 id="karty" data-cap="Здесь карты и отзывы: тексты карточек, плакат с QR и ответы на отзывы.">Карты, отзывы и сайт</h2>
 <div class="cards"><a class="card" href="https://tdom78.ru/cards.html" target="_blank"><b>Тексты для карточек</b><span>Яндекс, 2ГИС и Google: описание, услуги, цены, логотип.</span><i>Открыть</i></a><a class="card" href="https://tdom78.ru/reviews.html" target="_blank"><b>Как собирать отзывы</b><span>Порядок действий и десять ответов.</span><i>Открыть</i></a><a class="card" href="https://tdom78.ru/blog/" target="_blank"><b>Блог на сайте</b><span>Статьи про цену отопления и выбор подрядчика.</span><i>Открыть</i></a><a class="card" href="https://tdom78.ru/report/" target="_blank"><b>Страница проекта</b><span>Что сделано по сайту и поиску.</span><i>Открыть</i></a></div>
 <h3>Плакат «Оставьте отзыв»</h3><p class="mut">QR-код ведёт на отзывы вашей карточки на Яндекс Картах. Распечатайте и отдавайте заказчику в день сдачи.</p><div class="sheet"><div class="grid one"><a href="plakat.jpg" target="_blank"><img src="plakat.jpg" loading="lazy" alt=""></a></div></div>
 <h3>Памятка: что отвечать на отзывы</h3><div class="sheet"><div class="grid one"><a href="pamyatka.jpg" target="_blank"><img src="pamyatka.jpg" loading="lazy" alt=""></a></div></div>
@@ -88,5 +110,59 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;color:v
 <p class="cover">Ролики смотрите на странице: https://tdom78.ru/paket/</p>
 <h2 id="dalshe" data-cap="Что будет дальше и что нужно от вас. Вопросы пишите в наш чат.">Что дальше</h2>
 <h3>Что нужно от вас</h3><ul><li>Дни, в которые вы работаете. Часы 9-18 у нас есть.</li><li>Пару фото одного и того же места «до» и «после», снятых с одной точки. Из них соберём «Было и стало».</li><li>Короткое видео с вами, 20-30 секунд: кто вы и что делаете. Поставим его в начало видео-визитки.</li><li>Когда Google подтвердит карточку, пришлите ссылку на неё, проверим заполнение.</li></ul>
-<h3>Что ещё впереди</h3><ul><li>Следующие статьи в блог пришлём вам на согласование. Две уже опубликованы.</li><li>Отчёт и повторный разбор в конце декабря: что видно по Метрике и Вебмастеру и что делать дальше.</li><li>«Было и стало», когда будут ваши пары фото.</li></ul><footer>Теплый дом · +7 995 998-69-29 · <a href="https://tdom78.ru">tdom78.ru</a></footer><script>document.querySelectorAll('.msg').forEach(m=>{const b=document.createElement('button');b.type='button';b.textContent='Скопировать';b.onclick=async()=>{const t=m.querySelector('.body').innerText;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Скопировано';setTimeout(()=>b.textContent='Скопировать',1500)};m.appendChild(b)})</script>
-<script>(function(){var g=i=>document.getElementById(i);if(!g('cb'))return;function f(){var b=+g('cb').value,c=+g('cc').value,v=+g('cv').value,k=c>0?b/c:0,z=k*v/100;g('o1').textContent=Math.round(k);g('o2').textContent=z?(z<1?'меньше одной':Math.round(z)):0;g('o3').textContent=z?Math.round(b/z).toLocaleString('ru-RU')+' ₽':'нет данных'}['cb','cc','cv'].forEach(i=>g(i).oninput=f);f()})()</script><p style="max-width:680px;margin:24px auto;padding:0 20px"><a href="../kanaly.html">Список Telegram-каналов для размещения</a></p></body></html>
+<h3>Что ещё впереди</h3><ul><li>Ссылки на материалы для заказчиков и очередь публикаций собраны в разделе «Статьи».</li><li>Отчёт и повторный разбор в конце декабря: что видно по Метрике и Вебмастеру и что делать дальше.</li><li>«Было и стало», когда будут ваши пары фото.</li></ul><footer>Теплый дом · +7 995 998-69-29 · <a href="https://tdom78.ru">tdom78.ru</a></footer><script>document.querySelectorAll('.msg').forEach(m=>{const b=document.createElement('button');b.type='button';b.textContent='Скопировать';b.onclick=async()=>{const t=m.querySelector('.body').innerText;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Скопировано';setTimeout(()=>b.textContent='Скопировать',1500)};m.appendChild(b)})</script>
+<script>(function(){var g=i=>document.getElementById(i);if(!g('cb'))return;function f(){var b=+g('cb').value,c=+g('cc').value,v=+g('cv').value,k=c>0?b/c:0,z=k*v/100;g('o1').textContent=Math.round(k);g('o2').textContent=z?(z<1?'меньше одной':Math.round(z)):0;g('o3').textContent=z?Math.round(b/z).toLocaleString('ru-RU')+' ₽':'нет данных'}['cb','cc','cv'].forEach(i=>g(i).oninput=f);f()})()</script><p style="max-width:680px;margin:24px auto;padding:0 20px"><a href="../kanaly.html">Список Telegram-каналов для размещения</a></p><script>(()=>{
+ const sec=document.querySelector('#journal'),list=sec.querySelector('[data-papers]'),notice=sec.querySelector('.jc-status');
+ const blog=new URL('../blog/',document.baseURI);
+ function safe(raw,preview=false){
+  if(typeof raw!=='string')return '';
+  try{const a=new URL(raw,document.baseURI);
+   if(a.origin!==blog.origin||!a.href.startsWith(blog.href)||a.hash||a.search)return '';
+   const path=a.pathname.slice(blog.pathname.length);
+   if(preview)return /^preview\/[\w-]+\/[\w-]+\/$/.test(path)?a.href:'';
+   return /^[\w-]+\/$/.test(path)&&path!=='preview/'?a.href:'';
+  }catch{return ''}
+ }
+ function make(tag,s,c){const el=document.createElement(tag);if(s)el.textContent=s;if(c)el.className=c;return el}
+ function row(a,allowCopy){
+   const item=make('li'),text=make('div',null,'jc-name');
+   const link=make('a',a.title);link.href=a.url;link.target='_blank';link.rel='noopener';text.append(link);item.append(text);
+   if(allowCopy){
+    const btn=make('button','Скопировать ссылку','jc-button');btn.type='button';btn.setAttribute('aria-label','Скопировать ссылку. '+a.title);
+    btn.onclick=async()=>{
+      item.querySelector('input')?.remove();
+      try{await navigator.clipboard.writeText(a.url);btn.textContent='Скопировано';setTimeout(()=>btn.textContent='Скопировать ссылку',1800);}
+      catch{const box=make('input');box.value=a.url;box.readOnly=true;box.setAttribute('aria-label','Ссылка для ручного копирования');item.append(box);box.focus();box.select();btn.textContent='Выделить ссылку'}
+    };item.append(btn);
+   }
+   return item;
+ }
+ function section(label,items,open=false,tip=''){
+   const part=make('details');part.open=open;part.append(make('summary',label+' · '+items.length));
+   if(tip)part.append(make('p',tip,'jc-caption'));
+   const ol=make('ol');ol.append(...items);part.append(ol);return part
+ }
+ function paint(data){
+   const keys=['published','awaiting','scheduled'];
+   if(!keys.every(k=>Array.isArray(data[k])&&data[k].every(a=>typeof a.title==='string'&&a.title.trim())))throw Error();
+   const pub=data.published.map(a=>({title:a.title,url:safe(a.url)}));
+   if(!pub.length||pub.some(a=>!a.url)||new Set(pub.map(a=>a.url)).size!==pub.length)throw Error();
+   const parts=[section('Опубликовано',pub.map(a=>row(a,true)),pub.length<=4||sec.hasAttribute('data-full'))];
+   if(data.scheduled.length){
+    const planned=data.scheduled.map(a=>{
+      let li=make('li'),label=make('div',a.title,'jc-name');
+      if(/^\d{4}-\d\d-\d\d$/.test(a.date)){let w=make('time',a.date.split('-').reverse().join('.'));w.dateTime=a.date;label.prepend(w)}
+      li.append(label);return li});
+    parts.push(section('В плане',planned,false,'Даты предварительные. Ссылки появятся после выхода статей.'));
+   }
+   if(data.awaiting.length){
+    const review=data.awaiting.map(a=>{
+     if(sec.hasAttribute('data-review')){const addr=safe(a.preview_url,true);if(addr)return row({url:addr,title:a.title},false)}
+     const li=make('li');li.append(make('div',a.title,'jc-name'));return li;
+    });
+    parts.push(section('На проверке',review,false,'Эти тексты ещё не опубликованы. Замечания можно передать в рабочем чате.'));
+   }
+   list.replaceChildren(...parts)
+ }
+ fetch(new URL('queue.json',blog),{cache:'no-store',credentials:'omit'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(paint).catch(()=>{notice.textContent='Обновить список не удалось. Публикации можно открыть в блоге.'});
+})();</script></body></html>
