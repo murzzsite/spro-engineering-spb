@@ -51,6 +51,21 @@
 <meta name="yandex-verification" content="3562bbac66c7195c" />
 <meta name="google-site-verification" content="EuFNx7kDp6vhhNNhBvuHRjhC-yKCUr8QupICMD8bU90" />
 
+<style>
+form .story-inquiry {
+  grid-column:1/-1; box-sizing:border-box; width:100%; min-width:0; flex:1 0 100%;
+  display:grid; justify-items:start; gap:.3rem; padding:.25rem 0 .45rem;
+  font:inherit; font-size:1rem; line-height:1.45; color:inherit; text-align:left;
+  overflow-wrap:anywhere; border-bottom:1px solid currentColor
+}
+form .story-inquiry button {
+  appearance:none; padding:0; margin:0; min-height:44px; max-width:100%;
+  width:auto; background:transparent; color:inherit; font:inherit; font-weight:600;
+  text-decoration:underline; text-underline-offset:.2em; border:none; cursor:pointer;
+  white-space:normal; text-align:left; text-transform:none; letter-spacing:normal
+}
+form .story-inquiry button:focus-visible { outline:2px solid currentColor; outline-offset:3px }
+</style>
 </head>
 <body>
 
@@ -434,5 +449,87 @@
 
 
 <!-- Analytics consent --><script src="analytics-consent.js" defer data-metrika data-hit></script><!-- /Analytics consent -->
+<script data-topic-hint>
+(() => {
+  const keys = new URLSearchParams(location.search).getAll("topic");
+  const suggestions = {
+  "water": {
+    "question": "Нужен расчёт водоснабжения дома. Какие сведения об источнике воды и точках подключения вам прислать?"
+  },
+  "estimate": {
+    "question": "Хочу получить смету по инженерным системам с отдельными суммами на оборудование, материалы и монтаж."
+  },
+  "rough": {
+    "question": "Какие выводы воды, отопления и электрики нужно согласовать до начала отделки?"
+  },
+  "tank": {
+    "question": "Какие сведения об участке и подъезде к нему нужны для оценки монтажа газгольдера?"
+  },
+  "plant": {
+    "question": "Планирую котельную в частном доме. Какие размеры помещения и данные о доме нужны для подбора оборудования?"
+  },
+  "floor": {
+    "question": "Хочу сравнить тёплый пол и радиаторы по стоимости монтажа для моего дома. Можно прислать план комнат?"
+  },
+  "wiring": {
+    "question": "Хочу обсудить электрику до отделки. Какие приборы и точки подключения отметить на плане?"
+  },
+  "heat": {
+    "question": "Нужен предварительный расчёт отопления частного дома. Какие данные об утеплении и площади подготовить?"
+  },
+  "contract": {
+    "question": "Хочу обсудить монтаж отопления и электрики. Как у вас устроены сдача этапов и гарантия на работы?"
+  }
+};
+  if (keys.length !== 1 || location.hash !== "#contact" ||
+      !Object.prototype.hasOwnProperty.call(suggestions, keys[0])) return;
+
+  const item = suggestions[keys[0]];
+  const form = document.getElementById("leadForm");
+  if (!form) return;
+  const field = form.elements.namedItem("comment");
+  const pick = item.select && form.elements.namedItem(item.select);
+  if (!field && !pick) return;
+  const panel = document.createElement("div");
+  panel.className = "story-inquiry";
+  const title = document.createElement("strong");
+  title.textContent = field ? "Можно начать с вопроса" : "Формат посещения";
+  const sample = document.createElement("span");
+  sample.textContent = field ? item.question : item.value;
+  const use = document.createElement("button");
+  use.type = "button";
+  use.textContent = field ? "Добавить в заявку" : "Выбрать этот вариант";
+  panel.append(title, sample, use);
+  form.prepend(panel);
+  const close = () => panel.remove();
+  if (field) {
+    if (field.value.trim()) return close();
+    field.addEventListener("input", close, {once:true});
+  }
+  let changed = false;
+  if (pick) pick.addEventListener("change", () => {
+    changed = true;
+    if (!field) close();
+  });
+  form.addEventListener("reset", close, {once:true});
+  window.addEventListener("hashchange", close, {once:true});
+  use.addEventListener("click", () => {
+    if (field && field.value.trim()) return close();
+    if (pick && !changed && (!field || pick.selectedIndex === 0) &&
+        Array.from(pick.options).some(option => option.value === item.value)) {
+      pick.value = item.value;
+      pick.dispatchEvent(new Event("change", {bubbles:true}));
+    }
+    if (field) {
+      const details = field.closest("details");
+      if (details) details.open = true;
+      field.value = item.question;
+      field.dispatchEvent(new Event("input", {bubbles:true}));
+    }
+    close();
+    (field || pick).focus();
+  }, {once:true});
+})();
+</script>
 </body>
 </html>
